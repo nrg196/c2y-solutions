@@ -58,10 +58,9 @@ const PRODUCTS = [
     ],
     "summary": "Perfumed, pH-neutral premium floor cleaner concentrate for all types of floors including marble, granite, marbonite, epoxy, vinyl, and polyurethane.",
     "features": [
-      "Innovative pH-neutral formula safe for marble, granite, and marbonite floors",
-      "Removes oil, grease, and carbon deposits from epoxy, vinyl, and polyurethane flooring",
-      "Pleasant perfume leaves floors fresh and clean",
-      "Highly concentrated multi-purpose cleaner for economical use"
+      "Ideal for industrial stain removal",
+      "Removes oil, grease, and carbon deposits",
+      "Economical in use"
     ],
     "specs": [
       [
@@ -97,10 +96,9 @@ const PRODUCTS = [
     ],
     "summary": "Concentrated floor cleaning liquid formulated for marble, granite, and glazed tile floors.",
     "features": [
-      "Specially formulated for marble, granite, and glazed tile floors",
       "Tough on dirt without affecting sensitive stone surfaces",
-      "Cleans effectively and leaves a shine on the cleaned surface",
-      "Concentrated formula for economical use"
+      "Cleans effectively and leaves a shine on cleaned surfaces",
+      "Economical in use"
     ],
     "specs": [
       [
@@ -128,10 +126,8 @@ const PRODUCTS = [
     ],
     "summary": "Concentrated antibacterial disinfectant floor cleaner safe for all floor surfaces including marble and granite.",
     "features": [
-      "Effective antibacterial floor cleaner that makes floors safe to use",
       "Removes tough stains effectively and leaves a pleasant fragrance",
-      "Safe for all floor types and does not affect natural stones like marble or granite",
-      "Concentrated form ensures economy in use"
+      "Economical in use"
     ],
     "specs": [
       [
@@ -166,7 +162,6 @@ const PRODUCTS = [
     "images": [],
     "summary": "Disinfectant floor cleaner formulated for hospitals and clinics.",
     "features": [
-      "Disinfectant floor cleaner designed for hospitals and clinics",
       "Tough on dirt without affecting floor surfaces",
       "Cleans effectively and leaves a shine"
     ],
@@ -192,9 +187,9 @@ const PRODUCTS = [
     ],
     "summary": "Bleach-free toilet cleaner that removes stubborn stains and limescale while killing germs.",
     "features": [
-      "Removes stubborn stains and limescale deposits for deep toilet cleaning",
-      "Effectively kills germs and deodorizes toilets",
-      "Bleach-free formula that does not affect septic tanks",
+      "Helps in deep cleaning of toilets",
+      "Deodorizes toilets",
+      "Does not affect septic tanks",
       "Economical in use"
     ],
     "specs": [
@@ -224,8 +219,6 @@ const PRODUCTS = [
     ],
     "summary": "Regular toilet cleaner for toilet bowls, ceramic tiles, and ceramic wash basins.",
     "features": [
-      "Effective regular toilet cleaner for restroom maintenance",
-      "Suitable for toilet bowls, ceramic tiles, and ceramic wash basins",
       "Concentrated formula for economical dilution"
     ],
     "specs": [
@@ -256,7 +249,6 @@ const PRODUCTS = [
     "images": [],
     "summary": "Concentrated bathroom cleaner for routine restroom maintenance.",
     "features": [
-      "Concentrated bathroom cleaner for regular restroom upkeep",
       "High dilution ratio ensures economical use"
     ],
     "specs": [
@@ -282,7 +274,6 @@ const PRODUCTS = [
     "summary": "Urinal screen that cleans and deodorizes. Available in customized fragrances.",
     "features": [
       "Triple-action cleaner and deodorizer with enzymes",
-      "Keeps urinals clean and neutralizes odor",
       "Safe to handle",
       "Designed to last 30 days"
     ],
@@ -338,8 +329,6 @@ const PRODUCTS = [
     "images": [],
     "summary": "Concentrated cleanser-cum-deodorant phenyle compound with pleasant fragrance for restrooms and floors.",
     "features": [
-      "Concentrated cleanser and deodorant liquid (phenyle compound)",
-      "Leaves a pleasant fragrance after cleaning",
       "High dilution ratio for economical use"
     ],
     "specs": [
@@ -369,8 +358,6 @@ const PRODUCTS = [
     ],
     "summary": "Tap cleaner and shiner that removes stubborn dirt and restores shine to restroom taps.",
     "features": [
-      "Removes stubborn dirt and buildup from taps and fittings",
-      "Restores the original shiny look of taps",
       "Ready for direct use for best results"
     ],
     "specs": [
@@ -399,11 +386,10 @@ const PRODUCTS = [
     ],
     "summary": "Enzyme-based liquid detergent suitable for all types of fabrics and washing machines.",
     "features": [
-      "Special enzyme formulation acts on tough soil for superb washing performance",
+      "Acts on tough soil for superb washing performance",
       "Does not fade fabric colors and contains optical brighteners",
       "Softens clothes and imparts a refreshing fragrance",
-      "Effective in hard water and economical in use",
-      "Suitable for all types of fabrics and washing machines"
+      "Effective in hard water and economical in use"
     ],
     "specs": [
       [
@@ -432,8 +418,6 @@ const PRODUCTS = [
     "summary": "Perfumed liquid fabric detergent with optical brighteners for hotels and commercial laundries.",
     "features": [
       "Delivers an excellent wash across all types of fabrics",
-      "Contains optical brighteners to enhance garment brightness",
-      "Imparts a pleasant fragrance to washed fabrics",
       "Concentrated dosage for economical laundry operation"
     ],
     "specs": [
@@ -464,7 +448,6 @@ const PRODUCTS = [
     "images": [],
     "summary": "Specialized stain remover for dirt and stains on shirt and jacket collars and cuffs.",
     "features": [
-      "Removes dirt and tough stains from collars and cuffs of shirts and jackets",
       "Suitable for all types of fabrics and economical in use",
       "Can be mixed with main detergent in machine wash for normal stains",
       "For tough stains, spray directly, soak for 5 minutes, and brush before main wash"
@@ -493,8 +476,7 @@ const PRODUCTS = [
     "images": [],
     "summary": "Concentrated rust stain remover for laundry fabrics.",
     "features": [
-      "Effectively removes rust stains from fabrics",
-      "Concentrated formula for economical dilution",
+      "Economical dilution",
       "Use with protective gloves"
     ],
     "specs": [
@@ -521,8 +503,8 @@ const PRODUCTS = [
     "images": [],
     "summary": "Sodium hypochlorite laundry bleach for whitening white fabrics.",
     "features": [
-      "Sodium hypochlorite bleach formulated for commercial laundries",
-      "Effective whitening and stain removal for white garments",
+      "Formulated for commercial laundries",
+      "Effective stain removal",
       "Should be used only on white clothes"
     ],
     "specs": [
@@ -545,8 +527,6 @@ const PRODUCTS = [
     "images": [],
     "summary": "Fabric freshener that imparts a pleasant fragrance and improves the feel of washed clothes.",
     "features": [
-      "Imparts a pleasant fragrance to washed clothes",
-      "Improves the feel and softness of fabrics",
       "Ideal finishing solution for commercial laundries"
     ],
     "specs": [
@@ -567,9 +547,7 @@ const PRODUCTS = [
     ],
     "summary": "Concentrated utensil cleaner that cuts through grease and dried food while staying gentle on hands.",
     "features": [
-      "Gentle on hands while cutting through grease and grime easily",
       "Leaves cutlery and kitchenware scratch-free with no residue",
-      "Removes hard, sticky, and dried food easily",
       "Works well even in hard water and very economical in use"
     ],
     "specs": [
@@ -595,7 +573,6 @@ const PRODUCTS = [
     ],
     "summary": "Special concentrated dishwashing liquid for manual utensil cleaning in hotels, restaurants, and canteens.",
     "features": [
-      "Specially formulated for manual dishwashing in hotels and canteens",
       "Removes food, oil, and stains effectively while preventing germ buildup",
       "High dilution ratio ensures economical use"
     ],
@@ -629,8 +606,7 @@ const PRODUCTS = [
     ],
     "summary": "Scale remover that eliminates hard water scale deposits and coffee/tea stains from steel, glass, boilers, tanks, and washing machines.",
     "features": [
-      "Removes calcium and magnesium hard water scale deposits and coffee/tea stains easily",
-      "Suitable for steel, glass surfaces, boilers, tanks, and washing machines",
+      "Dissolves calcium and magnesium mineral deposits",
       "Does not affect compatible surfaces when used as directed",
       "Not to be used on aluminium surfaces"
     ],
@@ -666,10 +642,9 @@ const PRODUCTS = [
     "images": [],
     "summary": "Concentrated brightener rinse aid for all types of commercial dishwashing machines.",
     "features": [
-      "Compatible with all types of commercial dishwashing machines",
       "Delivers a sparkling finish on dishes and glassware",
       "Brightens effectively even in hard water",
-      "Concentrated dosage for economical operation"
+      "Economical in use"
     ],
     "specs": [
       [
@@ -691,7 +666,7 @@ const PRODUCTS = [
     "images": [],
     "summary": "Concentrated cleaning liquid for commercial dishwashing machines in kitchens and canteens.",
     "features": [
-      "Compatible with all types of commercial dishwashing machines",
+      "Compatible with all types of dishwashing machines",
       "Cleans intensively even in hard water conditions",
       "Removes tough and hard stains from dishes and vessels",
       "Economical and time-saving for commercial kitchens"
@@ -717,7 +692,7 @@ const PRODUCTS = [
     "summary": "Heavy-duty cleaning solution for grills, ovens, and fryers in commercial kitchens, bakeries, and canteens.",
     "features": [
       "Removes hard, sticky, and dried food substances easily",
-      "Leaves grills, ovens, and fryers clean and bright",
+      "Leaves surfaces clean and bright",
       "Leaves no residue and rinses off easily",
       "Best used undiluted on warm surfaces (can be diluted up to 1:10 if required)"
     ],
@@ -745,7 +720,6 @@ const PRODUCTS = [
     "images": [],
     "summary": "Concentrated instant tarnish remover liquid for EPNS and silverware.",
     "features": [
-      "Removes tarnish from EPNS and silverware instantly",
       "Safe on metal surfaces without causing damage",
       "Can be reused multiple times until the solution turns black",
       "Ready-to-use dip solution (do not dilute)"
@@ -770,10 +744,10 @@ const PRODUCTS = [
     "images": [],
     "summary": "Organic chlorine disinfection tablets for food-source and general hygiene sanitization.",
     "features": [
-      "Organic chlorine formulation that is less harmful than ordinary bleach",
+      "Less harmful than ordinary bleach",
       "Allows accurate chlorine percentage measurement",
       "Easy to store and distribute without deteriorating over time",
-      "Suitable for broad-spectrum disinfection applications"
+      "Broad-spectrum disinfection"
     ],
     "specs": [
       [
@@ -798,9 +772,7 @@ const PRODUCTS = [
     "summary": "Concentrated streak-free glass cleaner that removes grime and prevents hard water stain buildup.",
     "features": [
       "Leaves the surface sparkling without affecting the glass",
-      "Cuts through grime and dirt easily without leaving streaks",
-      "Regular use prevents buildup of hard water stains on windows",
-      "Concentrated formula for versatile, economical cleaning"
+      "Versatile and economical in use"
     ],
     "specs": [
       [
@@ -826,8 +798,7 @@ const PRODUCTS = [
     "features": [
       "Removes hard water stains, dirt, and atmospheric dust thoroughly",
       "Leaves glass surfaces sparkling and streak-free",
-      "Suitable for glass panels, windowpanes, tabletops, TV monitors, and chandeliers",
-      "Concentrated formula for economical use"
+      "Economical in use"
     ],
     "specs": [
       [
@@ -859,8 +830,6 @@ const PRODUCTS = [
     ],
     "summary": "Gentle, non-toxic liquid hand wash that removes dirt and soil easily.",
     "features": [
-      "Gentle on hands with no toxic ingredients",
-      "Effectively cleans hands by removing dirt and soil easily",
       "Easy to wash and rinse off",
       "Economical in use"
     ],
@@ -883,9 +852,8 @@ const PRODUCTS = [
     ],
     "summary": "Pleasantly perfumed liquid hand wash that is gentle on hands and cleans thoroughly, available in Silky and Rose variants.",
     "features": [
-      "Pleasantly perfumed and gentle on hands",
-      "Removes dirt, grime, and germs thoroughly",
-      "Available in two types: Silky (direct use) and Rose (concentrated)",
+      "Removes dirt, grime, and germs",
+      "Silky variant for direct use; Rose variant is concentrated",
       "Economical in use and easy to rinse off"
     ],
     "specs": [
@@ -909,20 +877,49 @@ const PRODUCTS = [
   },
   {
     "id": "sterile-g",
-    "name": "Sterile G",
+    "name": "Sterill-G Hand Sanitizer",
     "model": "",
     "category": "hand",
     "make": "C2Y Solutions",
-    "images": [],
-    "summary": "Available in 100 ml, 250 ml flip cap, 500 ml spray, 1 L and 5 L packs.",
-    "features": [],
+    "images": [
+      "images/products/sterill-g.jpg",
+      "images/products/sterill-g-2.jpg"
+    ],
+    "summary": "Advanced handrub hand sanitizer for external use only, effective against bacteria, fungi, and other microbes.",
+    "features": [
+      "Ready to use — not to be diluted with water"
+    ],
     "specs": [
+      [
+        "Usage",
+        "Advanced handrub sanitizer (external use only)"
+      ],
+      [
+        "Usage instructions",
+        "Take 5–9 ml (1–2 pumps from the nozzle) in your palm and rub well for 20 to 30 seconds"
+      ],
+      [
+        "Composition",
+        "Propan-2-ol IP 70% v/v, Chlorhexidine Gluconate Solution IP 2.5% v/v (equivalent to Chlorhexidine Gluconate Solution 0.5% v/v)"
+      ],
+      [
+        "Dilution",
+        "Direct use (not to be diluted with water)"
+      ],
+      [
+        "Certification",
+        "ISO 9001:2015 Certified"
+      ],
+      [
+        "Safety / Precautions",
+        "Keep away from children; avoid exposure to heat, sunlight, flammable items, and eyes"
+      ],
       [
         "Pack sizes",
         "100 ml, 250 ml (flip cap), 500 ml (spray), 1 L, 5 L"
       ]
     ],
-    "verify": "Confirm usage/type and add product photo."
+    "verify": "Add product photo."
   },
   {
     "id": "sac-total",
@@ -971,10 +968,7 @@ const PRODUCTS = [
     ],
     "summary": "Ready-to-use furniture polish for easy maintenance and long-lasting shine on wood and laminates.",
     "features": [
-      "Formulated for easy maintenance of wooden furniture and laminates",
-      "Does not affect the surface",
-      "Retains shine for a longer period",
-      "Ready for direct use"
+      "Does not affect the surface"
     ],
     "specs": [
       [
@@ -1002,7 +996,6 @@ const PRODUCTS = [
     ],
     "summary": "Ready-to-use stainless steel polish for non-cookery SS surfaces such as lifts, railings, and ornamental columns.",
     "features": [
-      "Ideal for non-cookery stainless steel surfaces like lifts, railings, ornamental columns, and interior panels",
       "Retains shine for a longer period",
       "Does not affect the surface",
       "Leaves a pleasant fragrance"
@@ -1031,10 +1024,9 @@ const PRODUCTS = [
     "images": [],
     "summary": "Concentrated industrial oil and grease spillage remover for shop floors and work surfaces.",
     "features": [
-      "Removes heavy oil and grease spillages effectively",
       "Helps reduce workplace slip and fall hazards",
       "Easily rinsable with water",
-      "Concentrated formula for economical use"
+      "Economical in use"
     ],
     "specs": [
       [
@@ -1073,9 +1065,12 @@ const PRODUCTS = [
       [
         "Dilution",
         "Ready to use"
+      ],
+      [
+        "Application",
+        "Indoor environments and on absorbent fabric materials"
       ]
-    ],
-    "verify": "Nature of Product: Water-based air freshener. \r\nApplication: Suitable for indoor environments and can be applied on absorbent fabric materials.\r\nUsage Instruction: Shake well before use. Spray onto absorbent fabric materials and indoor environments for best results.\r\nKey Benefits: Pleasant aroma, long-lasting freshness, eco-friendly formulation.  \r\nUSP: Water Based, Non-Alcoholic, Non-Aerosol, Safe for indoor use."
+    ]
   },
   {
     "id": "safe",
@@ -1088,9 +1083,7 @@ const PRODUCTS = [
     ],
     "summary": "Herbal natural-oil mosquito and small insect repellent for indoor spaces.",
     "features": [
-      "Made from herbal-based natural oils",
-      "Safe and effective way to keep mosquitoes away",
-      "Also drives away small insects like ants, moths, and flies",
+      "Drives away ants, moths, and flies",
       "Concentrated formula for easy dilution"
     ],
     "specs": [
@@ -1123,8 +1116,7 @@ const PRODUCTS = [
     ],
     "summary": "Concentrated automobile wash liquid for cars, bikes, vans, and all types of vehicles.",
     "features": [
-      "Specially prepared for cleaning all types of automobiles (cars, bikes, vans)",
-      "Concentrated formula for economical vehicle washing"
+      "Economical in use"
     ],
     "specs": [
       [
@@ -1152,9 +1144,9 @@ const PRODUCTS = [
     ],
     "summary": "Concentrated car and bike wash that removes oil, grease, and mud while imparting shine.",
     "features": [
-      "Concentrated, effective, and economical vehicle wash",
-      "Removes oil, grease, and mud effectively even in hard water",
-      "Imparts a shiny look without affecting exterior vehicle coatings"
+      "Works well even in hard water",
+      "Does not affect exterior vehicle coatings",
+      "Economical in use"
     ],
     "specs": [
       [
@@ -1178,10 +1170,10 @@ const PRODUCTS = [
     ],
     "summary": "Touch-free wall-mounted dispenser for hospitals, hotels, offices and more.",
     "features": [
-      "Touch-free, hygienic dispensing",
+      "Hygienic dispensing",
       "Easy to install and refill",
       "3 to 5 ml per cycle in 3 to 5 seconds",
-      "For hospitals, hotels, offices, gyms, restaurants, malls and schools"
+      "Also suitable for gyms, restaurants, malls, and schools"
     ],
     "specs": [
       [
@@ -1216,9 +1208,13 @@ const PRODUCTS = [
     "model": "",
     "category": "hygiene",
     "make": "C2Y Solutions",
-    "images": [],
-    "summary": "3-ply face mask with melt-blown filter layer. Available in blue and green, customized.",
-    "features": [],
+    "images": [
+      "images/products/mask.jpg"
+    ],
+    "summary": "3-ply face mask with melt-blown filter layer.",
+    "features": [
+      "Available in blue and green, customized."
+    ],
     "specs": [
       [
         "Type",
