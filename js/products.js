@@ -87,7 +87,7 @@ const PRODUCTS = [
       ],
       [
         "Dilution",
-        "1:60"
+        "1:50 to 1:60"
       ]
     ]
   },
@@ -154,7 +154,7 @@ const PRODUCTS = [
       ],
       [
         "Dilution",
-        "1:10 to 1:15"
+        "Direct use"
       ]
     ]
   },
@@ -231,7 +231,11 @@ const PRODUCTS = [
     "specs": [
       [
         "Usage",
-        "Laundry detergent"
+        "Perfumed fabric detergent"
+      ],
+      [
+        "Dilution",
+        "8 to 10 ml per kg load"
       ],
       [
         "Suitable for",
@@ -272,7 +276,11 @@ const PRODUCTS = [
     "specs": [
       [
         "Usage",
-        "Perfumed dishwash"
+        "Perfumed dishwashing liquid"
+      ],
+      [
+        "Dilution",
+        "1:80 to 1:100"
       ],
       [
         "Pack size",
@@ -324,7 +332,11 @@ const PRODUCTS = [
     "specs": [
       [
         "Usage",
-        "Glass and window cleaner"
+        "Glass / any laminated surface cleaner"
+      ],
+      [
+        "Dilution",
+        "1:40 to 1:50"
       ]
     ]
   },
@@ -372,7 +384,11 @@ const PRODUCTS = [
     "specs": [
       [
         "Usage",
-        "Hand wash"
+        "Perfumed hand wash"
+      ],
+      [
+        "Dilution",
+        "Direct use"
       ]
     ]
   },
@@ -410,6 +426,10 @@ const PRODUCTS = [
         "All-purpose cleaner"
       ],
       [
+        "Dilution",
+        "1:50 to 1:60"
+      ],
+      [
         "Pack size",
         "5 L can"
       ]
@@ -430,14 +450,17 @@ const PRODUCTS = [
     "specs": [
       [
         "Usage",
-        "All-purpose cleaner"
+        "Scale remover"
+      ],
+      [
+        "Dilution",
+        "Direct use"
       ],
       [
         "Pack size",
         "5 L can"
       ]
-    ],
-    "verify": "Old site lists usage as 'ALL PURPOSE CLEANER' for a descaler. Confirm the correct usage."
+    ]
   },
   {
     "id": "sac-shine-up",
@@ -453,7 +476,11 @@ const PRODUCTS = [
     "specs": [
       [
         "Usage",
-        "Wood and leather upholstery shiner"
+        "Wood polish"
+      ],
+      [
+        "Dilution",
+        "Direct use"
       ],
       [
         "Pack size",
@@ -478,6 +505,10 @@ const PRODUCTS = [
         "Tap cleaner and shiner"
       ],
       [
+        "Dilution",
+        "Direct use"
+      ],
+      [
         "Pack size",
         "5 L can"
       ]
@@ -497,7 +528,11 @@ const PRODUCTS = [
     "specs": [
       [
         "Usage",
-        "Stainless steel shiner"
+        "Stainless steel polish"
+      ],
+      [
+        "Dilution",
+        "Direct use"
       ],
       [
         "Pack size",
@@ -548,8 +583,12 @@ const PRODUCTS = [
         "Herbal-based mosquito repellent"
       ],
       [
+        "Dilution",
+        "1:5"
+      ],
+      [
         "Pack size",
-        "5 L can"
+        "1:5"
       ]
     ]
   },
@@ -568,6 +607,10 @@ const PRODUCTS = [
       [
         "Usage",
         "Car and bike wash"
+      ],
+      [
+        "Dilution",
+        "1:60 to 1:70"
       ],
       [
         "Pack size",
@@ -742,7 +785,7 @@ const PRODUCTS = [
   },
   {
     "id": "etp-site-installation",
-    "name": "ETP Screening Installation",
+    "name": "Vertical conveyor filter",
     "model": "",
     "category": "etp",
     "make": "C2Y Solutions",
