@@ -690,8 +690,7 @@ const PRODUCTS = [
     "category": "etp",
     "make": "C2Y Solutions",
     "images": [
-      "images/products/etp-drum-filter.jpg",
-      "videos/drum-filter-field-work.mp4"
+      "images/products/etp-drum-filter.jpg"
     ],
     "summary": "Motor-driven rotating drum screen that separates solids from effluent.",
     "features": [
@@ -714,7 +713,8 @@ const PRODUCTS = [
     "category": "etp",
     "make": "C2Y Solutions",
     "images": [
-      "videos/conveyor-filter.mp4"
+      "images/products/conveyor-filter.jpg",
+      "images/products/stirrer.jpg"
     ],
     "summary": "Mesh belt conveyor that screens out solids from incoming effluent.",
     "features": [],
@@ -727,13 +727,14 @@ const PRODUCTS = [
     "verify": "Summary is based on the video only. Confirm and add specs."
   },
   {
-    "id": "etp-swap-half",
-    "name": "Swap Filter (Half Drum)",
-    "model": "",
+    "id": "etp-swap-filter",
+    "name": "Swap Filter",
+    "model": "Half drum, Quarter drum",
     "category": "etp",
     "make": "C2Y Solutions",
     "images": [
-      "videos/swap-filter-half-drum.mp4"
+      "images/products/swap-filter-qtr-drum.jpg",
+      "images/products/swap-filter-half-drum.jpg"
     ],
     "summary": "Half-drum curved screen filter with motorized cleaning arm.",
     "features": [],
@@ -744,62 +745,5 @@ const PRODUCTS = [
       ]
     ],
     "verify": "Name taken from the video file 'SWAP FILTER HLF DRUM'. Confirm the name (Swap or Sweep?) and add specs."
-  },
-  {
-    "id": "etp-swap-quarter",
-    "name": "Swap Filter (Quarter Drum)",
-    "model": "",
-    "category": "etp",
-    "make": "C2Y Solutions",
-    "images": [
-      "videos/swap-filter-quarter-drum.mp4"
-    ],
-    "summary": "Quarter-drum curved screen filter with motorized cleaning arm.",
-    "features": [],
-    "specs": [
-      [
-        "Specifications",
-        "Available on request"
-      ]
-    ],
-    "verify": "Name taken from the video file 'SWAP FILTER QTR DRUM'. Confirm the name and add specs."
-  },
-  {
-    "id": "etp-stirrer",
-    "name": "Stirrer",
-    "model": "",
-    "category": "etp",
-    "make": "C2Y Solutions",
-    "images": [
-      "videos/stirrer.mp4"
-    ],
-    "summary": "Motorized stirrer for effluent treatment tanks.",
-    "features": [],
-    "specs": [
-      [
-        "Specifications",
-        "Available on request"
-      ]
-    ],
-    "verify": "Summary is based on the video file name only. Confirm and add specs."
-  },
-  {
-    "id": "etp-site-installation",
-    "name": "Vertical conveyor filter",
-    "model": "",
-    "category": "etp",
-    "make": "C2Y Solutions",
-    "images": [
-      "videos/etp-site-installation.mp4"
-    ],
-    "summary": "Site video of a C2Y screening installation at an effluent inlet.",
-    "features": [],
-    "specs": [
-      [
-        "Specifications",
-        "Available on request"
-      ]
-    ],
-    "verify": "Video file was unnamed (VID-20220915-WA0004). Confirm which product this is and rename."
   }
 ];

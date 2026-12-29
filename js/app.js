@@ -214,11 +214,13 @@
   // ETP video tiles
   const etp = document.getElementById("etp-videos");
   if (etp) {
-    PRODUCTS.filter(p => p.category === "etp" && media(p).some(isVideo)).slice(0, 6).forEach(p => {
+    PRODUCTS.filter(p => p.category === "etp" && media(p).length).slice(0, 6).forEach(p => {
       const b = document.createElement("button");
       b.type = "button";
       b.className = "etp-tile";
-      b.innerHTML = `<img src="${esc(poster(media(p).find(isVideo)))}" alt="" loading="lazy"><span>${esc(p.name)}</span>`;
+      const v = media(p).find(isVideo);
+      const thumb = v ? poster(v) : imgSrc(media(p)[0]);
+      b.innerHTML = `<img src="${esc(thumb)}" alt="" loading="lazy"><span>${esc(p.name)}</span>`;
       b.addEventListener("click", () => { openProduct(p); const i = media(p).findIndex(isVideo); if (i > 0) $("dlg-thumbs").querySelectorAll("button")[i].click(); });
       etp.appendChild(b);
     });
