@@ -311,7 +311,9 @@ const PRODUCTS = [
     "model": "",
     "category": "toilet",
     "make": "C2Y Solutions",
-    "images": [],
+    "images": [
+      "images/products/phenyl.jpg"
+    ],
     "summary": "Diluted phenyl floor cleaner.",
     "features": [
       "Freshner for toilets"
@@ -393,7 +395,7 @@ const PRODUCTS = [
     "category": "laundry",
     "make": "Lotusmatic",
     "images": [
-      "https://images.cdn-files-a.com/uploads/1989620/800_5c8c93b107d85.jpg"
+      "images/products/detergent.jpg"
     ],
     "summary": "Enzyme-based liquid detergent suitable for all types of fabrics and washing machines.",
     "features": [
@@ -561,7 +563,7 @@ const PRODUCTS = [
     "category": "kitchen",
     "make": "Lotusmatic",
     "images": [
-      "https://images.cdn-files-a.com/uploads/1989620/800_5c87796a0bfff.jpg"
+      "images/products/dishwash.jpg"
     ],
     "summary": "Concentrated utensil cleaner that cuts through grease and dried food while staying gentle on hands.",
     "features": [
@@ -791,7 +793,7 @@ const PRODUCTS = [
     "category": "glass",
     "make": "Lotusmatic",
     "images": [
-      "https://images.cdn-files-a.com/uploads/1989620/800_5c87785f1203f.jpg"
+      "images/products/glass-cleaner.jpg"
     ],
     "summary": "Concentrated streak-free glass cleaner that removes grime and prevents hard water stain buildup.",
     "features": [
@@ -876,7 +878,8 @@ const PRODUCTS = [
     "category": "hand",
     "make": "SAC",
     "images": [
-      "https://images.cdn-files-a.com/uploads/1989620/800_5c8b418a938cf.jpg"
+      "https://images.cdn-files-a.com/uploads/1989620/800_5c8b418a938cf.jpg",
+      "images/products/liqsol-p-silky.jpg"
     ],
     "summary": "Pleasantly perfumed liquid hand wash that is gentle on hands and cleans thoroughly, available in Silky and Rose variants.",
     "features": [
@@ -1050,7 +1053,9 @@ const PRODUCTS = [
     "model": "",
     "category": "room",
     "make": "British Clean",
-    "images": [],
+    "images": [
+      "images/products/british-clean.jpg"
+    ],
     "summary": "Ready-to-use freshener for any area that needs a fresh atmosphere.",
     "features": [
       "Water-based air freshener formulation.",
