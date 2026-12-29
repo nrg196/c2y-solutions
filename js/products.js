@@ -66,6 +66,10 @@ const PRODUCTS = [
       [
         "Dilution",
         "1:60"
+      ],
+      [
+        "Pack size",
+        "5 L can (1 L available at ₹20 extra; retail & bulk)"
       ]
     ]
   },
@@ -88,6 +92,10 @@ const PRODUCTS = [
       [
         "Dilution",
         "1:50 to 1:60"
+      ],
+      [
+        "Pack size",
+        "5 L can (1 L available at ₹20 extra; retail & bulk)"
       ]
     ]
   },
@@ -100,7 +108,7 @@ const PRODUCTS = [
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8b80694acea.jpg"
     ],
-    "summary": "Perfumed floor cleaner for everyday mopping.",
+    "summary": "Perfumed floor cleaner for everyday mopping. Available in customized fragrances.",
     "features": [],
     "specs": [
       [
@@ -110,16 +118,45 @@ const PRODUCTS = [
       [
         "Dilution",
         "1:80"
+      ],
+      [
+        "Fragrances",
+        "Lemon, Citra, Lavender, Sandal, Jasmine"
+      ],
+      [
+        "Customization",
+        "Available"
       ]
     ],
     "verify": "Old site says 'DILUATION: 1:80 per liter'. Confirm the dilution wording."
+  },
+  {
+    "id": "diluted-phenyl",
+    "name": "Diluted Phenyl",
+    "model": "",
+    "category": "floor",
+    "make": "",
+    "images": [],
+    "summary": "Diluted phenyl floor cleaner.",
+    "features": [],
+    "specs": [
+      [
+        "Usage",
+        "Floor cleaner"
+      ],
+      [
+        "Type",
+        "Diluted phenyl"
+      ]
+    ],
+    "verify": "Confirm pack sizes and add product photo."
   },
   {
     "id": "toilet-cleaner",
     "name": "Toilet Cleaner",
     "model": "",
     "category": "toilet",
-    "make": "C2Y Solutions",
+    "make": "Lotus Matic",
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c87783416c5e.jpg"
     ],
@@ -145,7 +182,7 @@ const PRODUCTS = [
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8b3fee65b91.jpg"
     ],
-    "summary": "Concentrated toilet and bowl cleaner.",
+    "summary": "Toilet and bowl cleaner for direct use.",
     "features": [],
     "specs": [
       [
@@ -155,6 +192,10 @@ const PRODUCTS = [
       [
         "Dilution",
         "Direct use"
+      ],
+      [
+        "Pack size",
+        "5 L can (1 L available at ₹20 extra; retail & bulk)"
       ]
     ]
   },
@@ -163,11 +204,11 @@ const PRODUCTS = [
     "name": "Urinal Pad",
     "model": "",
     "category": "toilet",
-    "make": "C2Y Solutions",
+    "make": "",
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8b7b166fa82.jpg"
     ],
-    "summary": "Urinal screen that cleans and deodorizes.",
+    "summary": "Urinal screen that cleans and deodorizes. Available in customized fragrances.",
     "features": [
       "Triple-action cleaner and deodorizer with enzymes",
       "Keeps urinals clean and neutralizes odor",
@@ -182,6 +223,14 @@ const PRODUCTS = [
       [
         "Service life",
         "Up to 30 days"
+      ],
+      [
+        "Fragrances",
+        "Orange, Mango, Mixed fruit"
+      ],
+      [
+        "Customization",
+        "Available"
       ]
     ]
   },
@@ -190,7 +239,7 @@ const PRODUCTS = [
     "name": "Liquid Detergent",
     "model": "",
     "category": "laundry",
-    "make": "C2Y Solutions",
+    "make": "Lotus Matic",
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8c93b107d85.jpg"
     ],
@@ -221,7 +270,7 @@ const PRODUCTS = [
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8b754190203.jpg"
     ],
-    "summary": "Liquid detergent for bucket wash.",
+    "summary": "Perfumed liquid fabric detergent.",
     "features": [
       "Dissolves easily in water and reaches stains effortlessly",
       "Penetrates quickly through layers of clothes for faster stain removal",
@@ -240,6 +289,10 @@ const PRODUCTS = [
       [
         "Suitable for",
         "Bucket wash"
+      ],
+      [
+        "Pack size",
+        "5 L can (1 L available at ₹20 extra; retail & bulk)"
       ]
     ]
   },
@@ -248,7 +301,7 @@ const PRODUCTS = [
     "name": "Dishwash",
     "model": "",
     "category": "kitchen",
-    "make": "C2Y Solutions",
+    "make": "Lotus Matic",
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c87796a0bfff.jpg"
     ],
@@ -284,7 +337,7 @@ const PRODUCTS = [
       ],
       [
         "Pack size",
-        "5 L can"
+        "5 L can (1 L available at ₹20 extra; retail & bulk)"
       ]
     ]
   },
@@ -293,7 +346,7 @@ const PRODUCTS = [
     "name": "Glass Cleaner",
     "model": "",
     "category": "glass",
-    "make": "C2Y Solutions",
+    "make": "Lotus Matic",
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c87785f1203f.jpg"
     ],
@@ -321,7 +374,7 @@ const PRODUCTS = [
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8b40b94eec1.jpg"
     ],
-    "summary": "Concentrated glass cleaner for streak-free shine.",
+    "summary": "Concentrated cleaner for glass and laminated surfaces.",
     "features": [
       "Leaves the surface sparkling without affecting the glass",
       "Cuts through grime and dirt easily",
@@ -337,6 +390,10 @@ const PRODUCTS = [
       [
         "Dilution",
         "1:40 to 1:50"
+      ],
+      [
+        "Pack size",
+        "5 L can (1 L available at ₹20 extra; retail & bulk)"
       ]
     ]
   },
@@ -345,7 +402,7 @@ const PRODUCTS = [
     "name": "Liquid Hand Wash",
     "model": "",
     "category": "hand",
-    "make": "C2Y Solutions",
+    "make": "Lotus Matic",
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8778a667e62.jpg"
     ],
@@ -373,7 +430,7 @@ const PRODUCTS = [
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8b418a938cf.jpg"
     ],
-    "summary": "Gentle liquid hand wash, economical in use.",
+    "summary": "Perfumed liquid hand wash for direct use, gentle on hands.",
     "features": [
       "Gentle on hands",
       "Removes dirt and soil easily",
@@ -389,15 +446,36 @@ const PRODUCTS = [
       [
         "Dilution",
         "Direct use"
+      ],
+      [
+        "Pack size",
+        "5 L can (1 L available at ₹20 extra; retail & bulk)"
       ]
     ]
+  },
+  {
+    "id": "sterile-g",
+    "name": "Sterile G",
+    "model": "",
+    "category": "hand",
+    "make": "C2Y Solutions",
+    "images": [],
+    "summary": "Available in 100 ml, 250 ml flip cap, 500 ml spray, 1 L and 5 L packs.",
+    "features": [],
+    "specs": [
+      [
+        "Pack sizes",
+        "100 ml, 250 ml (flip cap), 500 ml (spray), 1 L, 5 L"
+      ]
+    ],
+    "verify": "Confirm usage/type and add product photo."
   },
   {
     "id": "multi-purpose-cleaner",
     "name": "Multi Purpose Cleaner",
     "model": "",
     "category": "surface",
-    "make": "C2Y Solutions",
+    "make": "Lotus Matic",
     "images": [],
     "summary": "Multi-purpose cleaner for everyday surfaces.",
     "features": [],
@@ -431,7 +509,7 @@ const PRODUCTS = [
       ],
       [
         "Pack size",
-        "5 L can"
+        "5 L can (1 L available at ₹20 extra; retail & bulk)"
       ]
     ],
     "verify": "Old site shows a 'Lemon' label. Confirm if Lemon is a fragrance variant."
@@ -458,7 +536,7 @@ const PRODUCTS = [
       ],
       [
         "Pack size",
-        "5 L can"
+        "1 L, 5 L can (retail & bulk)"
       ]
     ]
   },
@@ -471,7 +549,7 @@ const PRODUCTS = [
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8b761931184.jpg"
     ],
-    "summary": "Shiner for wood and leather upholstery.",
+    "summary": "Polish for wood surfaces.",
     "features": [],
     "specs": [
       [
@@ -484,7 +562,7 @@ const PRODUCTS = [
       ],
       [
         "Pack size",
-        "5 L can"
+        "5 L can (1 L available at ₹20 extra; retail & bulk)"
       ]
     ]
   },
@@ -510,7 +588,7 @@ const PRODUCTS = [
       ],
       [
         "Pack size",
-        "5 L can"
+        "5 L can (1 L available at ₹20 extra; retail & bulk)"
       ]
     ]
   },
@@ -523,7 +601,7 @@ const PRODUCTS = [
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8b76ec0d8a8.jpg"
     ],
-    "summary": "Shiner for stainless steel surfaces.",
+    "summary": "Polish for stainless steel surfaces.",
     "features": [],
     "specs": [
       [
@@ -536,7 +614,7 @@ const PRODUCTS = [
       ],
       [
         "Pack size",
-        "5 L can"
+        "5 L can (1 L available at ₹20 extra; retail & bulk)"
       ]
     ]
   },
@@ -545,7 +623,7 @@ const PRODUCTS = [
     "name": "Room Freshener",
     "model": "",
     "category": "room",
-    "make": "C2Y Solutions",
+    "make": "Lotus Matic",
     "images": [],
     "summary": "Ready-to-use freshener for any area that needs a fresh atmosphere.",
     "features": [
@@ -588,7 +666,7 @@ const PRODUCTS = [
       ],
       [
         "Pack size",
-        "1:5"
+        "5 L can (1 L available at ₹20 extra; retail & bulk)"
       ]
     ]
   },
@@ -614,7 +692,7 @@ const PRODUCTS = [
       ],
       [
         "Pack size",
-        "5 L can"
+        "5 L can (1 L available at ₹20 extra; retail & bulk)"
       ]
     ]
   },
@@ -684,8 +762,33 @@ const PRODUCTS = [
     ]
   },
   {
+    "id": "mask-3ply",
+    "name": "3-Ply Face Mask",
+    "model": "",
+    "category": "hygiene",
+    "make": "",
+    "images": [],
+    "summary": "3-ply face mask with melt-blown filter layer. Available in blue and green, customized.",
+    "features": [],
+    "specs": [
+      [
+        "Type",
+        "3-ply with melt-blown filter layer"
+      ],
+      [
+        "Colors",
+        "Blue, Green"
+      ],
+      [
+        "Customization",
+        "Available"
+      ]
+    ],
+    "verify": "Confirm pack quantity and add product photo."
+  },
+  {
     "id": "etp-drum-filter",
-    "name": "ETP Rotary Drum Filter",
+    "name": "Rotary Drum Filter",
     "model": "",
     "category": "etp",
     "make": "C2Y Solutions",
@@ -695,8 +798,7 @@ const PRODUCTS = [
     "summary": "Motor-driven rotating drum screen that separates solids from effluent.",
     "features": [
       "Stainless steel frame",
-      "Geared motor drive",
-      "Field installation video included"
+      "Geared motor drive"
     ],
     "specs": [
       [
@@ -736,7 +838,7 @@ const PRODUCTS = [
       "images/products/swap-filter-qtr-drum.jpg",
       "images/products/swap-filter-half-drum.jpg"
     ],
-    "summary": "Half-drum curved screen filter with motorized cleaning arm.",
+    "summary": "Curved screen filter with motorized cleaning arm, available in half-drum and quarter-drum models.",
     "features": [],
     "specs": [
       [
