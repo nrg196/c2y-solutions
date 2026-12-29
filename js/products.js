@@ -56,16 +56,29 @@ const PRODUCTS = [
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8b3f6358eea.jpeg"
     ],
-    "summary": "Perfumed floor cleaner concentrate.",
-    "features": [],
+    "summary": "Perfumed, pH-neutral premium floor cleaner concentrate for all types of floors including marble, granite, marbonite, epoxy, vinyl, and polyurethane.",
+    "features": [
+      "Innovative pH-neutral formula safe for marble, granite, and marbonite floors",
+      "Removes oil, grease, and carbon deposits from epoxy, vinyl, and polyurethane flooring",
+      "Pleasant perfume leaves floors fresh and clean",
+      "Highly concentrated multi-purpose cleaner for economical use"
+    ],
     "specs": [
       [
         "Usage",
-        "Perfumed floor cleaner"
+        "Perfumed multi-purpose floor cleaner"
+      ],
+      [
+        "Suitable for",
+        "Marble, granite, marbonite, epoxy, vinyl, and polyurethane floors"
+      ],
+      [
+        "pH",
+        "Neutral"
       ],
       [
         "Dilution",
-        "1:60"
+        "1:50 to 1:80 with water"
       ],
       [
         "Pack size",
@@ -82,16 +95,21 @@ const PRODUCTS = [
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8b79ad7d7b7.jpg"
     ],
-    "summary": "Floor cleaner for marble and granite surfaces.",
-    "features": [],
+    "summary": "Concentrated floor cleaning liquid formulated for marble, granite, and glazed tile floors.",
+    "features": [
+      "Specially formulated for marble, granite, and glazed tile floors",
+      "Tough on dirt without affecting sensitive stone surfaces",
+      "Cleans effectively and leaves a shine on the cleaned surface",
+      "Concentrated formula for economical use"
+    ],
     "specs": [
       [
         "Usage",
-        "Marble and granite floor cleaner"
+        "Marble, granite, and glazed tile floor cleaner"
       ],
       [
         "Dilution",
-        "1:50 to 1:60"
+        "1:50 to 1:60 with water"
       ],
       [
         "Pack size",
@@ -104,16 +122,21 @@ const PRODUCTS = [
     "name": "Floor Cleaner",
     "model": "",
     "category": "floor",
-    "make": "Lotus Matic",
+    "make": "Lotusmatic",
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8b80694acea.jpg"
     ],
-    "summary": "Perfumed floor cleaner for everyday mopping. Available in customized fragrances.",
-    "features": [],
+    "summary": "Concentrated antibacterial disinfectant floor cleaner safe for all floor surfaces including marble and granite.",
+    "features": [
+      "Effective antibacterial floor cleaner that makes floors safe to use",
+      "Removes tough stains effectively and leaves a pleasant fragrance",
+      "Safe for all floor types and does not affect natural stones like marble or granite",
+      "Concentrated form ensures economy in use"
+    ],
     "specs": [
       [
         "Usage",
-        "Perfumed floor cleaner"
+        "Antibacterial disinfectant floor cleaner"
       ],
       [
         "Dilution",
@@ -121,57 +144,74 @@ const PRODUCTS = [
       ],
       [
         "Fragrances",
-        "Lemon, Citra, Lavender, Sandal, Jasmine"
+        "Jasmine, Sandal, Neem (customized fragrances available)"
       ],
       [
         "Customization",
         "Available"
+      ],
+      [
+        "Pack size",
+        "500 ml, 1000 ml"
       ]
     ],
-    "verify": "Old site says 'DILUATION: 1:80 per liter'. Confirm the dilution wording."
+    "verify": "Same as Liqsol M"
   },
   {
-    "id": "diluted-phenyl",
-    "name": "Diluted Phenyl",
+    "id": "brite-hd",
+    "name": "Brite HD",
     "model": "",
     "category": "floor",
-    "make": "",
+    "make": "SAC",
     "images": [],
-    "summary": "Diluted phenyl floor cleaner.",
-    "features": [],
+    "summary": "Disinfectant floor cleaner formulated for hospitals and clinics.",
+    "features": [
+      "Disinfectant floor cleaner designed for hospitals and clinics",
+      "Tough on dirt without affecting floor surfaces",
+      "Cleans effectively and leaves a shine"
+    ],
     "specs": [
       [
         "Usage",
-        "Floor cleaner"
+        "Disinfectant floor cleaner"
       ],
       [
-        "Type",
-        "Diluted phenyl"
+        "Application",
+        "Hospitals and clinics"
       ]
-    ],
-    "verify": "Confirm pack sizes and add product photo."
+    ]
   },
   {
     "id": "toilet-cleaner",
     "name": "Toilet Cleaner",
     "model": "",
     "category": "toilet",
-    "make": "Lotus Matic",
+    "make": "Lotusmatic",
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c87783416c5e.jpg"
     ],
-    "summary": "Ready-to-use toilet and bowl cleaner.",
-    "features": [],
+    "summary": "Bleach-free toilet cleaner that removes stubborn stains and limescale while killing germs.",
+    "features": [
+      "Removes stubborn stains and limescale deposits for deep toilet cleaning",
+      "Effectively kills germs and deodorizes toilets",
+      "Bleach-free formula that does not affect septic tanks",
+      "Economical in use"
+    ],
     "specs": [
       [
         "Usage",
-        "Toilet and bowl cleaner"
+        "Bleach-free toilet cleaner"
       ],
       [
         "Dilution",
         "Direct use"
+      ],
+      [
+        "Pack size",
+        "500 ml"
       ]
-    ]
+    ],
+    "verify": "Same as Stainex T Strong"
   },
   {
     "id": "stainex-t-strong",
@@ -182,20 +222,51 @@ const PRODUCTS = [
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8b3fee65b91.jpg"
     ],
-    "summary": "Toilet and bowl cleaner for direct use.",
-    "features": [],
+    "summary": "Regular toilet cleaner for toilet bowls, ceramic tiles, and ceramic wash basins.",
+    "features": [
+      "Effective regular toilet cleaner for restroom maintenance",
+      "Suitable for toilet bowls, ceramic tiles, and ceramic wash basins",
+      "Concentrated formula for economical dilution"
+    ],
     "specs": [
       [
         "Usage",
-        "Toilet and bowl cleaner"
+        "Regular toilet and ceramic cleaner"
+      ],
+      [
+        "Suitable for",
+        "Toilet bowls, ceramic tiles, ceramic wash basins"
       ],
       [
         "Dilution",
-        "Direct use"
+        "1:10 to 1:15 with water"
       ],
       [
         "Pack size",
         "5 L can (1 L available at ₹20 extra; retail & bulk)"
+      ]
+    ]
+  },
+  {
+    "id": "stainex-t-f",
+    "name": "Stainex T (F)",
+    "model": "",
+    "category": "toilet",
+    "make": "SAC",
+    "images": [],
+    "summary": "Concentrated bathroom cleaner for routine restroom maintenance.",
+    "features": [
+      "Concentrated bathroom cleaner for regular restroom upkeep",
+      "High dilution ratio ensures economical use"
+    ],
+    "specs": [
+      [
+        "Usage",
+        "Concentrated bathroom cleaner"
+      ],
+      [
+        "Dilution",
+        "1:40 to 1:50 with water"
       ]
     ]
   },
@@ -235,29 +306,115 @@ const PRODUCTS = [
     ]
   },
   {
-    "id": "liquid-detergent",
-    "name": "Liquid Detergent",
+    "id": "diluted-phenyl",
+    "name": "Phenyl",
     "model": "",
-    "category": "laundry",
-    "make": "Lotus Matic",
-    "images": [
-      "https://images.cdn-files-a.com/uploads/1989620/800_5c8c93b107d85.jpg"
-    ],
-    "summary": "Liquid detergent for bucket wash, top load and front load washing machines.",
+    "category": "toilet",
+    "make": "C2Y Solutions",
+    "images": [],
+    "summary": "Diluted phenyl floor cleaner.",
     "features": [
-      "Dissolves easily in water and reaches stains effortlessly",
-      "Penetrates quickly through layers of clothes for faster stain removal",
-      "Safe on hands",
-      "Dip-Dab-Drop method for tough stains"
+      "Freshner for toilets"
     ],
     "specs": [
       [
         "Usage",
-        "Laundry detergent"
+        "Floor cleaner"
+      ],
+      [
+        "Type",
+        "Diluted phenyl"
+      ]
+    ]
+  },
+  {
+    "id": "gel-phenyl",
+    "name": "SAC Gel",
+    "model": "",
+    "category": "toilet",
+    "make": "SAC",
+    "images": [],
+    "summary": "Concentrated cleanser-cum-deodorant phenyle compound with pleasant fragrance for restrooms and floors.",
+    "features": [
+      "Concentrated cleanser and deodorant liquid (phenyle compound)",
+      "Leaves a pleasant fragrance after cleaning",
+      "High dilution ratio for economical use"
+    ],
+    "specs": [
+      [
+        "Usage",
+        "Cleanser-cum-deodorant (phenyle compound)"
+      ],
+      [
+        "Dilution",
+        "1:50 to 1:60 with water"
+      ],
+      [
+        "Pack size",
+        "1 L"
+      ]
+    ],
+    "verify": "Diluted to phenyl"
+  },
+  {
+    "id": "tcs",
+    "name": "TCS",
+    "model": "",
+    "category": "toilet",
+    "make": "SAC",
+    "images": [
+      "https://images.cdn-files-a.com/uploads/1989620/800_5c8b76a66ab0c.jpg"
+    ],
+    "summary": "Tap cleaner and shiner that removes stubborn dirt and restores shine to restroom taps.",
+    "features": [
+      "Removes stubborn dirt and buildup from taps and fittings",
+      "Restores the original shiny look of taps",
+      "Ready for direct use for best results"
+    ],
+    "specs": [
+      [
+        "Usage",
+        "Tap cleaner and shiner"
+      ],
+      [
+        "Dilution",
+        "Direct use"
+      ],
+      [
+        "Pack size",
+        "5 L can (1 L available at ₹20 extra; retail & bulk)"
+      ]
+    ]
+  },
+  {
+    "id": "liquid-detergent",
+    "name": "Liquid Detergent",
+    "model": "",
+    "category": "laundry",
+    "make": "Lotusmatic",
+    "images": [
+      "https://images.cdn-files-a.com/uploads/1989620/800_5c8c93b107d85.jpg"
+    ],
+    "summary": "Enzyme-based liquid detergent suitable for all types of fabrics and washing machines.",
+    "features": [
+      "Special enzyme formulation acts on tough soil for superb washing performance",
+      "Does not fade fabric colors and contains optical brighteners",
+      "Softens clothes and imparts a refreshing fragrance",
+      "Effective in hard water and economical in use",
+      "Suitable for all types of fabrics and washing machines"
+    ],
+    "specs": [
+      [
+        "Usage",
+        "Liquid laundry detergent"
       ],
       [
         "Suitable for",
-        "Bucket wash, top load and front load machines"
+        "All types of fabrics and washing machines"
+      ],
+      [
+        "Pack size",
+        "500 ml, 1000 ml"
       ]
     ]
   },
@@ -270,25 +427,25 @@ const PRODUCTS = [
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8b754190203.jpg"
     ],
-    "summary": "Perfumed liquid fabric detergent.",
+    "summary": "Perfumed liquid fabric detergent with optical brighteners for hotels and commercial laundries.",
     "features": [
-      "Dissolves easily in water and reaches stains effortlessly",
-      "Penetrates quickly through layers of clothes for faster stain removal",
-      "Safe on hands",
-      "Dip-Dab-Drop method for tough stains"
+      "Delivers an excellent wash across all types of fabrics",
+      "Contains optical brighteners to enhance garment brightness",
+      "Imparts a pleasant fragrance to washed fabrics",
+      "Concentrated dosage for economical laundry operation"
     ],
     "specs": [
       [
         "Usage",
-        "Perfumed fabric detergent"
-      ],
-      [
-        "Dilution",
-        "8 to 10 ml per kg load"
+        "Perfumed liquid fabric detergent"
       ],
       [
         "Suitable for",
-        "Bucket wash"
+        "All types of fabrics (hotels and commercial laundries)"
+      ],
+      [
+        "Dosage",
+        "7 to 10 ml per kg dry load"
       ],
       [
         "Pack size",
@@ -297,20 +454,130 @@ const PRODUCTS = [
     ]
   },
   {
+    "id": "sac-cuff-and-collar",
+    "name": "SAC Cuff and Collar",
+    "model": "",
+    "category": "laundry",
+    "make": "SAC",
+    "images": [],
+    "summary": "Specialized stain remover for dirt and stains on shirt and jacket collars and cuffs.",
+    "features": [
+      "Removes dirt and tough stains from collars and cuffs of shirts and jackets",
+      "Suitable for all types of fabrics and economical in use",
+      "Can be mixed with main detergent in machine wash for normal stains",
+      "For tough stains, spray directly, soak for 5 minutes, and brush before main wash"
+    ],
+    "specs": [
+      [
+        "Usage",
+        "Collar and cuff stain remover"
+      ],
+      [
+        "Suitable for",
+        "All types of fabrics"
+      ],
+      [
+        "Dosage",
+        "15 to 20 g per kg dry cloth"
+      ]
+    ]
+  },
+  {
+    "id": "sac-1000",
+    "name": "SAC 1000",
+    "model": "",
+    "category": "laundry",
+    "make": "SAC",
+    "images": [],
+    "summary": "Concentrated rust stain remover for laundry fabrics.",
+    "features": [
+      "Effectively removes rust stains from fabrics",
+      "Concentrated formula for economical dilution",
+      "Use with protective gloves"
+    ],
+    "specs": [
+      [
+        "Usage",
+        "Rust stain remover for fabrics"
+      ],
+      [
+        "Dilution",
+        "1:10 with water"
+      ],
+      [
+        "Safety",
+        "Use with gloves"
+      ]
+    ]
+  },
+  {
+    "id": "sac-hypo",
+    "name": "SAC HYPO",
+    "model": "",
+    "category": "laundry",
+    "make": "SAC",
+    "images": [],
+    "summary": "Sodium hypochlorite laundry bleach for whitening white fabrics.",
+    "features": [
+      "Sodium hypochlorite bleach formulated for commercial laundries",
+      "Effective whitening and stain removal for white garments",
+      "Should be used only on white clothes"
+    ],
+    "specs": [
+      [
+        "Usage",
+        "Laundry bleach (sodium hypochlorite)"
+      ],
+      [
+        "Suitable for",
+        "White clothes only"
+      ]
+    ]
+  },
+  {
+    "id": "sac-1100",
+    "name": "SAC 1100",
+    "model": "",
+    "category": "laundry",
+    "make": "SAC",
+    "images": [],
+    "summary": "Fabric freshener that imparts a pleasant fragrance and improves the feel of washed clothes.",
+    "features": [
+      "Imparts a pleasant fragrance to washed clothes",
+      "Improves the feel and softness of fabrics",
+      "Ideal finishing solution for commercial laundries"
+    ],
+    "specs": [
+      [
+        "Usage",
+        "Fabric freshener"
+      ]
+    ]
+  },
+  {
     "id": "dishwash",
     "name": "Dishwash",
     "model": "",
     "category": "kitchen",
-    "make": "Lotus Matic",
+    "make": "Lotusmatic",
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c87796a0bfff.jpg"
     ],
-    "summary": "Dishwash liquid for utensils.",
-    "features": [],
+    "summary": "Concentrated utensil cleaner that cuts through grease and dried food while staying gentle on hands.",
+    "features": [
+      "Gentle on hands while cutting through grease and grime easily",
+      "Leaves cutlery and kitchenware scratch-free with no residue",
+      "Removes hard, sticky, and dried food easily",
+      "Works well even in hard water and very economical in use"
+    ],
     "specs": [
       [
         "Usage",
-        "Dishwash"
+        "Utensil / dishwash liquid cleaner"
+      ],
+      [
+        "Pack size",
+        "250 ml, 500 ml, 1000 ml"
       ]
     ],
     "verify": "Old site has no description for this product. Add usage, dilution and pack size."
@@ -324,16 +591,24 @@ const PRODUCTS = [
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8b4215ee6f7.jpg"
     ],
-    "summary": "Perfumed dishwash liquid in a bulk can.",
-    "features": [],
+    "summary": "Special concentrated dishwashing liquid for manual utensil cleaning in hotels, restaurants, and canteens.",
+    "features": [
+      "Specially formulated for manual dishwashing in hotels and canteens",
+      "Removes food, oil, and stains effectively while preventing germ buildup",
+      "High dilution ratio ensures economical use"
+    ],
     "specs": [
       [
         "Usage",
-        "Perfumed dishwashing liquid"
+        "Manual dishwashing liquid"
+      ],
+      [
+        "Application",
+        "Hotels, restaurants, and canteens"
       ],
       [
         "Dilution",
-        "1:80 to 1:100"
+        "1:80 to 1:100 with water"
       ],
       [
         "Pack size",
@@ -342,26 +617,197 @@ const PRODUCTS = [
     ]
   },
   {
-    "id": "glass-cleaner",
-    "name": "Glass Cleaner",
+    "id": "sac-descaler",
+    "name": "SAC Descaler",
     "model": "",
-    "category": "glass",
-    "make": "Lotus Matic",
+    "category": "kitchen",
+    "make": "SAC",
     "images": [
-      "https://images.cdn-files-a.com/uploads/1989620/800_5c87785f1203f.jpg"
+      "https://images.cdn-files-a.com/uploads/1989620/800_5c8b77e881381.jpg"
     ],
-    "summary": "Streak-free cleaner that leaves glass sparkling.",
+    "summary": "Scale remover that eliminates hard water scale deposits and coffee/tea stains from steel, glass, boilers, tanks, and washing machines.",
     "features": [
-      "Leaves the surface sparkling without affecting the glass",
-      "Cuts through grime and dirt easily",
-      "Does not leave streaks",
-      "Concentrated formula for economy in use",
-      "Regular use prevents hard water stains on windows"
+      "Removes calcium and magnesium hard water scale deposits and coffee/tea stains easily",
+      "Suitable for steel, glass surfaces, boilers, tanks, and washing machines",
+      "Does not affect compatible surfaces when used as directed",
+      "Not to be used on aluminium surfaces"
     ],
     "specs": [
       [
         "Usage",
-        "Glass and window cleaner"
+        "Hard water scale and stain remover"
+      ],
+      [
+        "Suitable for",
+        "Steel, glass, boilers, tanks, washing machines"
+      ],
+      [
+        "Dilution",
+        "Direct use for tough scale; 1:5 to 1:10 with water for general descaling"
+      ],
+      [
+        "Caution",
+        "Not to be used on aluminium surfaces"
+      ],
+      [
+        "Pack size",
+        "1 L, 5 L can (retail & bulk)"
+      ]
+    ]
+  },
+  {
+    "id": "sac-mach",
+    "name": "SAC MACH",
+    "model": "",
+    "category": "kitchen",
+    "make": "SAC",
+    "images": [],
+    "summary": "Concentrated brightener rinse aid for all types of commercial dishwashing machines.",
+    "features": [
+      "Compatible with all types of commercial dishwashing machines",
+      "Delivers a sparkling finish on dishes and glassware",
+      "Brightens effectively even in hard water",
+      "Concentrated dosage for economical operation"
+    ],
+    "specs": [
+      [
+        "Usage",
+        "Dishwashing machine brightener"
+      ],
+      [
+        "Dosage",
+        "0.5 to 1 ml per litre of water"
+      ]
+    ]
+  },
+  {
+    "id": "sac-avon",
+    "name": "SAC AVON",
+    "model": "",
+    "category": "kitchen",
+    "make": "SAC",
+    "images": [],
+    "summary": "Concentrated cleaning liquid for commercial dishwashing machines in kitchens and canteens.",
+    "features": [
+      "Compatible with all types of commercial dishwashing machines",
+      "Cleans intensively even in hard water conditions",
+      "Removes tough and hard stains from dishes and vessels",
+      "Economical and time-saving for commercial kitchens"
+    ],
+    "specs": [
+      [
+        "Usage",
+        "Dishwashing machine cleaning liquid"
+      ],
+      [
+        "Dosage",
+        "1 to 3 g per litre of water"
+      ]
+    ]
+  },
+  {
+    "id": "sac-grill",
+    "name": "SAC Grill",
+    "model": "",
+    "category": "kitchen",
+    "make": "SAC",
+    "images": [],
+    "summary": "Heavy-duty cleaning solution for grills, ovens, and fryers in commercial kitchens, bakeries, and canteens.",
+    "features": [
+      "Removes hard, sticky, and dried food substances easily",
+      "Leaves grills, ovens, and fryers clean and bright",
+      "Leaves no residue and rinses off easily",
+      "Best used undiluted on warm surfaces (can be diluted up to 1:10 if required)"
+    ],
+    "specs": [
+      [
+        "Usage",
+        "Grill, oven, and fryer cleaner"
+      ],
+      [
+        "Application",
+        "Kitchens, bakeries, and canteens"
+      ],
+      [
+        "Dilution",
+        "Direct use on warm surface (or up to 1:10 with water)"
+      ]
+    ]
+  },
+  {
+    "id": "flash-silver-dip",
+    "name": "Flash Silver Dip",
+    "model": "",
+    "category": "kitchen",
+    "make": "SAC",
+    "images": [],
+    "summary": "Concentrated instant tarnish remover liquid for EPNS and silverware.",
+    "features": [
+      "Removes tarnish from EPNS and silverware instantly",
+      "Safe on metal surfaces without causing damage",
+      "Can be reused multiple times until the solution turns black",
+      "Ready-to-use dip solution (do not dilute)"
+    ],
+    "specs": [
+      [
+        "Usage",
+        "EPNS and silver tarnish remover"
+      ],
+      [
+        "Dilution",
+        "Direct use (not to be diluted)"
+      ]
+    ]
+  },
+  {
+    "id": "chlorine-tablet",
+    "name": "Chlorine Tablet",
+    "model": "",
+    "category": "kitchen",
+    "make": "SAC",
+    "images": [],
+    "summary": "Organic chlorine disinfection tablets for food-source and general hygiene sanitization.",
+    "features": [
+      "Organic chlorine formulation that is less harmful than ordinary bleach",
+      "Allows accurate chlorine percentage measurement",
+      "Easy to store and distribute without deteriorating over time",
+      "Suitable for broad-spectrum disinfection applications"
+    ],
+    "specs": [
+      [
+        "Usage",
+        "Organic chlorine disinfectant tablets"
+      ],
+      [
+        "Application",
+        "Food-source and general disinfection"
+      ]
+    ]
+  },
+  {
+    "id": "glass-cleaner",
+    "name": "Glass Cleaner",
+    "model": "",
+    "category": "glass",
+    "make": "Lotusmatic",
+    "images": [
+      "https://images.cdn-files-a.com/uploads/1989620/800_5c87785f1203f.jpg"
+    ],
+    "summary": "Concentrated streak-free glass cleaner that removes grime and prevents hard water stain buildup.",
+    "features": [
+      "Leaves the surface sparkling without affecting the glass",
+      "Cuts through grime and dirt easily without leaving streaks",
+      "Regular use prevents buildup of hard water stains on windows",
+      "Concentrated formula for versatile, economical cleaning"
+    ],
+    "specs": [
+      [
+        "Usage",
+        "Concentrated glass cleaner"
+      ],
+      [
+        "Pack size",
+        "500 ml"
       ]
     ]
   },
@@ -374,22 +820,25 @@ const PRODUCTS = [
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8b40b94eec1.jpg"
     ],
-    "summary": "Concentrated cleaner for glass and laminated surfaces.",
+    "summary": "Concentrated glass cleaner for glass panels, windowpanes, tabletops, TV monitors, and glass chandeliers.",
     "features": [
-      "Leaves the surface sparkling without affecting the glass",
-      "Cuts through grime and dirt easily",
-      "Does not leave streaks",
-      "Concentrated formula for economy in use",
-      "Regular use prevents hard water stains on windows"
+      "Removes hard water stains, dirt, and atmospheric dust thoroughly",
+      "Leaves glass surfaces sparkling and streak-free",
+      "Suitable for glass panels, windowpanes, tabletops, TV monitors, and chandeliers",
+      "Concentrated formula for economical use"
     ],
     "specs": [
       [
         "Usage",
-        "Glass / any laminated surface cleaner"
+        "Concentrated glass cleaner"
+      ],
+      [
+        "Suitable for",
+        "Glass panels, windowpanes, tabletops, TV monitors, glass chandeliers"
       ],
       [
         "Dilution",
-        "1:40 to 1:50"
+        "1:40 to 1:50 with water"
       ],
       [
         "Pack size",
@@ -402,50 +851,52 @@ const PRODUCTS = [
     "name": "Liquid Hand Wash",
     "model": "",
     "category": "hand",
-    "make": "Lotus Matic",
+    "make": "Lotusmatic",
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8778a667e62.jpg"
     ],
-    "summary": "Gentle liquid hand wash that cleans effectively.",
+    "summary": "Gentle, non-toxic liquid hand wash that removes dirt and soil easily.",
     "features": [
-      "Gentle on hands",
-      "Removes dirt and soil easily",
-      "No toxic ingredients",
-      "Economical in use",
-      "Easy to wash and rinse off"
+      "Gentle on hands with no toxic ingredients",
+      "Effectively cleans hands by removing dirt and soil easily",
+      "Easy to wash and rinse off",
+      "Economical in use"
     ],
     "specs": [
       [
         "Usage",
-        "Hand wash"
+        "Liquid hand wash"
       ]
     ]
   },
   {
     "id": "liqsol-p-silky",
-    "name": "Liqsol P Silky",
+    "name": "Liqsol P",
     "model": "",
     "category": "hand",
     "make": "SAC",
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8b418a938cf.jpg"
     ],
-    "summary": "Perfumed liquid hand wash for direct use, gentle on hands.",
+    "summary": "Pleasantly perfumed liquid hand wash that is gentle on hands and cleans thoroughly, available in Silky and Rose variants.",
     "features": [
-      "Gentle on hands",
-      "Removes dirt and soil easily",
-      "No toxic ingredients",
-      "Economical in use",
-      "Easy to wash and rinse off"
+      "Pleasantly perfumed and gentle on hands",
+      "Removes dirt, grime, and germs thoroughly",
+      "Available in two types: Silky (direct use) and Rose (concentrated)",
+      "Economical in use and easy to rinse off"
     ],
     "specs": [
       [
         "Usage",
-        "Perfumed hand wash"
+        "Perfumed liquid hand wash"
+      ],
+      [
+        "Variants",
+        "Silky (direct use), Rose (1:2 to 1:3 with water)"
       ],
       [
         "Dilution",
-        "Direct use"
+        "Silky: Direct use; Rose: 1:2 to 1:3 with water"
       ],
       [
         "Pack size",
@@ -471,23 +922,6 @@ const PRODUCTS = [
     "verify": "Confirm usage/type and add product photo."
   },
   {
-    "id": "multi-purpose-cleaner",
-    "name": "Multi Purpose Cleaner",
-    "model": "",
-    "category": "surface",
-    "make": "Lotus Matic",
-    "images": [],
-    "summary": "Multi-purpose cleaner for everyday surfaces.",
-    "features": [],
-    "specs": [
-      [
-        "Usage",
-        "Multi-purpose cleaner"
-      ]
-    ],
-    "verify": "Old site has no description or product photo. Add details and a photo."
-  },
-  {
     "id": "sac-total",
     "name": "SAC Total",
     "model": "",
@@ -496,16 +930,25 @@ const PRODUCTS = [
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8b7797baf10.jpg"
     ],
-    "summary": "All-purpose cleaner in a bulk can.",
-    "features": [],
+    "summary": "Concentrated all-purpose liquid detergent for restaurants, canteens, and kitchens.",
+    "features": [
+      "Eliminates grease and dried food stains effectively",
+      "Gentle on hands and easily rinsable without residue",
+      "Safe for use on a variety of surfaces",
+      "High dilution ratio for economical use"
+    ],
     "specs": [
       [
         "Usage",
-        "All-purpose cleaner"
+        "All-purpose concentrated liquid detergent"
+      ],
+      [
+        "Application",
+        "Restaurants, canteens, kitchens, and multi-surface cleaning"
       ],
       [
         "Dilution",
-        "1:50 to 1:60"
+        "1:80 to 1:100 with water"
       ],
       [
         "Pack size",
@@ -513,32 +956,6 @@ const PRODUCTS = [
       ]
     ],
     "verify": "Old site shows a 'Lemon' label. Confirm if Lemon is a fragrance variant."
-  },
-  {
-    "id": "sac-descaler",
-    "name": "SAC Descaler",
-    "model": "",
-    "category": "surface",
-    "make": "SAC",
-    "images": [
-      "https://images.cdn-files-a.com/uploads/1989620/800_5c8b77e881381.jpg"
-    ],
-    "summary": "Descaler in a bulk can.",
-    "features": [],
-    "specs": [
-      [
-        "Usage",
-        "Scale remover"
-      ],
-      [
-        "Dilution",
-        "Direct use"
-      ],
-      [
-        "Pack size",
-        "1 L, 5 L can (retail & bulk)"
-      ]
-    ]
   },
   {
     "id": "sac-shine-up",
@@ -549,38 +966,17 @@ const PRODUCTS = [
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8b761931184.jpg"
     ],
-    "summary": "Polish for wood surfaces.",
-    "features": [],
-    "specs": [
-      [
-        "Usage",
-        "Wood polish"
-      ],
-      [
-        "Dilution",
-        "Direct use"
-      ],
-      [
-        "Pack size",
-        "5 L can (1 L available at ₹20 extra; retail & bulk)"
-      ]
-    ]
-  },
-  {
-    "id": "tcs",
-    "name": "TCS",
-    "model": "",
-    "category": "surface",
-    "make": "SAC",
-    "images": [
-      "https://images.cdn-files-a.com/uploads/1989620/800_5c8b76a66ab0c.jpg"
+    "summary": "Ready-to-use furniture polish for easy maintenance and long-lasting shine on wood and laminates.",
+    "features": [
+      "Formulated for easy maintenance of wooden furniture and laminates",
+      "Does not affect the surface",
+      "Retains shine for a longer period",
+      "Ready for direct use"
     ],
-    "summary": "Tap cleaner and shiner.",
-    "features": [],
     "specs": [
       [
         "Usage",
-        "Tap cleaner and shiner"
+        "Wood and laminate furniture polish"
       ],
       [
         "Dilution",
@@ -588,7 +984,7 @@ const PRODUCTS = [
       ],
       [
         "Pack size",
-        "5 L can (1 L available at ₹20 extra; retail & bulk)"
+        "1 L"
       ]
     ]
   },
@@ -601,36 +997,68 @@ const PRODUCTS = [
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8b76ec0d8a8.jpg"
     ],
-    "summary": "Polish for stainless steel surfaces.",
-    "features": [],
+    "summary": "Ready-to-use stainless steel polish for non-cookery SS surfaces such as lifts, railings, and ornamental columns.",
+    "features": [
+      "Ideal for non-cookery stainless steel surfaces like lifts, railings, ornamental columns, and interior panels",
+      "Retains shine for a longer period",
+      "Does not affect the surface",
+      "Leaves a pleasant fragrance"
+    ],
     "specs": [
       [
         "Usage",
-        "Stainless steel polish"
+        "Stainless steel polish (non-cookery surfaces)"
       ],
       [
         "Dilution",
-        "Direct use"
+        "Ready to use (direct use)"
       ],
       [
         "Pack size",
-        "5 L can (1 L available at ₹20 extra; retail & bulk)"
+        "1 L"
+      ]
+    ]
+  },
+  {
+    "id": "degreasol-liquid",
+    "name": "Degreasol Liquid",
+    "model": "",
+    "category": "surface",
+    "make": "SAC",
+    "images": [],
+    "summary": "Concentrated industrial oil and grease spillage remover for shop floors and work surfaces.",
+    "features": [
+      "Removes heavy oil and grease spillages effectively",
+      "Helps reduce workplace slip and fall hazards",
+      "Easily rinsable with water",
+      "Concentrated formula for economical use"
+    ],
+    "specs": [
+      [
+        "Usage",
+        "Oil and grease spillage remover"
+      ],
+      [
+        "Dilution",
+        "1:20 to 1:30 with water"
       ]
     ]
   },
   {
     "id": "room-freshener",
-    "name": "Room Freshener",
+    "name": "Air Freshener",
     "model": "",
     "category": "room",
-    "make": "Lotus Matic",
+    "make": "British Clean",
     "images": [],
     "summary": "Ready-to-use freshener for any area that needs a fresh atmosphere.",
     "features": [
-      "Natural ingredients",
-      "Refreshing fragrance",
-      "Environment friendly",
-      "Ready to use"
+      "Water-based air freshener formulation.",
+      "Non-alcoholic and non-aerosol formula.",
+      "Provides long-lasting freshness for up to 4–6 hours.",
+      "Releases a pleasant indoor aroma.",
+      "Eco-friendly and safe for indoor environments.",
+      "Refreshing fragrances in British Lime, Live Orange, Strawberry, Lavender, Green Apple, Royal Brut, Mystic Jasmine, Ever Fresh, British Sandal, King Flower, dream Flower, Dancing Flower"
     ],
     "specs": [
       [
@@ -642,7 +1070,7 @@ const PRODUCTS = [
         "Ready to use"
       ]
     ],
-    "verify": "Old site photo is a generic banner, not the product. Add a product photo."
+    "verify": "Nature of Product: Water-based air freshener. \r\nApplication: Suitable for indoor environments and can be applied on absorbent fabric materials.\r\nUsage Instruction: Shake well before use. Spray onto absorbent fabric materials and indoor environments for best results.\r\nKey Benefits: Pleasant aroma, long-lasting freshness, eco-friendly formulation.  \r\nUSP: Water Based, Non-Alcoholic, Non-Aerosol, Safe for indoor use."
   },
   {
     "id": "safe",
@@ -653,16 +1081,25 @@ const PRODUCTS = [
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8b7926cd876.jpg"
     ],
-    "summary": "Herbal-based mosquito repellent.",
-    "features": [],
+    "summary": "Herbal natural-oil mosquito and small insect repellent for indoor spaces.",
+    "features": [
+      "Made from herbal-based natural oils",
+      "Safe and effective way to keep mosquitoes away",
+      "Also drives away small insects like ants, moths, and flies",
+      "Concentrated formula for easy dilution"
+    ],
     "specs": [
       [
         "Usage",
-        "Herbal-based mosquito repellent"
+        "Herbal mosquito and insect repellent"
+      ],
+      [
+        "Composition",
+        "Herbal-based natural oils"
       ],
       [
         "Dilution",
-        "1:5"
+        "1:3 to 1:5 with water"
       ],
       [
         "Pack size",
@@ -679,16 +1116,19 @@ const PRODUCTS = [
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8b784799da9.jpg"
     ],
-    "summary": "Car and bike wash in a bulk can.",
-    "features": [],
+    "summary": "Concentrated automobile wash liquid for cars, bikes, vans, and all types of vehicles.",
+    "features": [
+      "Specially prepared for cleaning all types of automobiles (cars, bikes, vans)",
+      "Concentrated formula for economical vehicle washing"
+    ],
     "specs": [
       [
         "Usage",
-        "Car and bike wash"
+        "Concentrated automobile wash"
       ],
       [
         "Dilution",
-        "1:60 to 1:70"
+        "1:40 to 1:50 with water"
       ],
       [
         "Pack size",
@@ -701,20 +1141,24 @@ const PRODUCTS = [
     "name": "Lotus Matic Car/Bike Wash",
     "model": "",
     "category": "vehicle",
-    "make": "Lotus Matic",
+    "make": "Lotusmatic",
     "images": [
       "https://images.cdn-files-a.com/uploads/1989620/800_5c8b78b0221eb.jpg"
     ],
-    "summary": "Car and bike wash in a bulk can.",
-    "features": [],
+    "summary": "Concentrated car and bike wash that removes oil, grease, and mud while imparting shine.",
+    "features": [
+      "Concentrated, effective, and economical vehicle wash",
+      "Removes oil, grease, and mud effectively even in hard water",
+      "Imparts a shiny look without affecting exterior vehicle coatings"
+    ],
     "specs": [
       [
         "Usage",
-        "Car and bike wash"
+        "Concentrated car and bike wash"
       ],
       [
         "Pack size",
-        "5 L can"
+        "500 ml"
       ]
     ]
   },
@@ -766,7 +1210,7 @@ const PRODUCTS = [
     "name": "3-Ply Face Mask",
     "model": "",
     "category": "hygiene",
-    "make": "",
+    "make": "C2Y Solutions",
     "images": [],
     "summary": "3-ply face mask with melt-blown filter layer. Available in blue and green, customized.",
     "features": [],
