@@ -92,7 +92,7 @@ const PRODUCTS = [
     "category": "floor",
     "make": "SAC",
     "images": [
-      "https://images.cdn-files-a.com/uploads/1989620/800_5c8b79ad7d7b7.jpg"
+      "images/products/liqsol-m.jpg"
     ],
     "summary": "Concentrated floor cleaning liquid formulated for marble, granite, and glazed tile floors.",
     "features": [
@@ -122,7 +122,7 @@ const PRODUCTS = [
     "category": "floor",
     "make": "Lotusmatic",
     "images": [
-      "https://images.cdn-files-a.com/uploads/1989620/800_5c8b80694acea.jpg"
+      "images/products/floor-cleaner.jpg"
     ],
     "summary": "Concentrated antibacterial disinfectant floor cleaner safe for all floor surfaces including marble and granite.",
     "features": [
@@ -159,7 +159,9 @@ const PRODUCTS = [
     "model": "",
     "category": "floor",
     "make": "SAC",
-    "images": [],
+    "images": [
+      "images/products/brite-hd.jpg"
+    ],
     "summary": "Disinfectant floor cleaner formulated for hospitals and clinics.",
     "features": [
       "Tough on dirt without affecting floor surfaces",
@@ -183,7 +185,7 @@ const PRODUCTS = [
     "category": "toilet",
     "make": "Lotusmatic",
     "images": [
-      "https://images.cdn-files-a.com/uploads/1989620/800_5c87783416c5e.jpg"
+      "images/products/toilet-cleaner.jpg"
     ],
     "summary": "Bleach-free toilet cleaner that removes stubborn stains and limescale while killing germs.",
     "features": [
@@ -215,7 +217,7 @@ const PRODUCTS = [
     "category": "toilet",
     "make": "SAC",
     "images": [
-      "https://images.cdn-files-a.com/uploads/1989620/800_5c8b3fee65b91.jpg"
+      "images/products/stainex-t-strong.jpg"
     ],
     "summary": "Regular toilet cleaner for toilet bowls, ceramic tiles, and ceramic wash basins.",
     "features": [
@@ -407,6 +409,37 @@ const PRODUCTS = [
     ]
   },
   {
+    "id": "baby-laundry-detergent",
+    "name": "Baby Laundry Detergent",
+    "model": "",
+    "category": "laundry",
+    "make": "Lotusmatic",
+    "images": [
+      "images/products/baby-laundry.jpg"
+    ],
+    "summary": "Mild, antibacterial liquid laundry detergent formulated for babies' clothes and tender skin.",
+    "features": [
+      "Does not fade fabric colors",
+      "Phosphate-free with no toxic ingredients",
+      "Economical in use"
+    ],
+    "specs": [
+      [
+        "Usage",
+        "Baby laundry detergent"
+      ],
+      [
+        "Formulation",
+        "Antibacterial, phosphate-free, non-toxic"
+      ],
+      [
+        "Suitable for",
+        "Babies' clothes and tender skin"
+      ]
+    ],
+    "verify": "Add product photo to images/products/baby-laundry-detergent.jpg"
+  },
+  {
     "id": "sac-700",
     "name": "SAC 700",
     "model": "",
@@ -500,7 +533,10 @@ const PRODUCTS = [
     "model": "",
     "category": "laundry",
     "make": "SAC",
-    "images": [],
+    "images": [
+      "images/products/sac-hypo.jpg",
+      "images/products/sac-hypo-2.jpg"
+    ],
     "summary": "Sodium hypochlorite laundry bleach for whitening white fabrics.",
     "features": [
       "Formulated for commercial laundries",
@@ -563,13 +599,43 @@ const PRODUCTS = [
     "verify": "Old site has no description for this product. Add usage, dilution and pack size."
   },
   {
+    "id": "kitchen-cleaner",
+    "name": "Kitchen Cleaner",
+    "model": "",
+    "category": "kitchen",
+    "make": "Lotusmatic",
+    "images": [
+      "images/products/kitchen-cleaner.jpg"
+    ],
+    "summary": "Concentrated kitchen cleaner that removes oil, grease, muck, and dried food stains from cooktops, sinks, chimneys, and tiles.",
+    "features": [
+      "Leaves surfaces cleaner and brighter without streaks",
+      "Economical in use"
+    ],
+    "specs": [
+      [
+        "Usage",
+        "Concentrated kitchen surface cleaner"
+      ],
+      [
+        "Suitable for",
+        "Gas cooktops, sinks, chimneys, and tile surfaces"
+      ],
+      [
+        "Pack size",
+        "500 ml"
+      ]
+    ],
+    "verify": "Add product photo to images/products/kitchen-cleaner.jpg"
+  },
+  {
     "id": "sac-new-det",
     "name": "SAC New Det",
     "model": "",
     "category": "kitchen",
     "make": "SAC",
     "images": [
-      "https://images.cdn-files-a.com/uploads/1989620/800_5c8b4215ee6f7.jpg"
+      "images/products/sac-new-det.jpg"
     ],
     "summary": "Special concentrated dishwashing liquid for manual utensil cleaning in hotels, restaurants, and canteens.",
     "features": [
@@ -639,7 +705,9 @@ const PRODUCTS = [
     "model": "",
     "category": "kitchen",
     "make": "SAC",
-    "images": [],
+    "images": [
+      "images/products/sac-mach.jpg"
+    ],
     "summary": "Concentrated brightener rinse aid for all types of commercial dishwashing machines.",
     "features": [
       "Delivers a sparkling finish on dishes and glassware",
@@ -663,7 +731,9 @@ const PRODUCTS = [
     "model": "",
     "category": "kitchen",
     "make": "SAC",
-    "images": [],
+    "images": [
+      "images/products/sac-avon.jpg"
+    ],
     "summary": "Concentrated cleaning liquid for commercial dishwashing machines in kitchens and canteens.",
     "features": [
       "Compatible with all types of dishwashing machines",
@@ -688,7 +758,9 @@ const PRODUCTS = [
     "model": "",
     "category": "kitchen",
     "make": "SAC",
-    "images": [],
+    "images": [
+      "images/products/sac-grill.jpg"
+    ],
     "summary": "Heavy-duty cleaning solution for grills, ovens, and fryers in commercial kitchens, bakeries, and canteens.",
     "features": [
       "Removes hard, sticky, and dried food substances easily",
@@ -792,7 +864,7 @@ const PRODUCTS = [
     "category": "glass",
     "make": "SAC",
     "images": [
-      "https://images.cdn-files-a.com/uploads/1989620/800_5c8b40b94eec1.jpg"
+      "images/products/glitter.jpg"
     ],
     "summary": "Concentrated glass cleaner for glass panels, windowpanes, tabletops, TV monitors, and glass chandeliers.",
     "features": [
@@ -826,7 +898,7 @@ const PRODUCTS = [
     "category": "hand",
     "make": "Lotusmatic",
     "images": [
-      "https://images.cdn-files-a.com/uploads/1989620/800_5c8778a667e62.jpg"
+      "images/products/handwash.jpg"
     ],
     "summary": "Gentle, non-toxic liquid hand wash that removes dirt and soil easily.",
     "features": [
@@ -847,7 +919,7 @@ const PRODUCTS = [
     "category": "hand",
     "make": "SAC",
     "images": [
-      "https://images.cdn-files-a.com/uploads/1989620/800_5c8b418a938cf.jpg",
+      "images/products/liqsol-p.jpg",
       "images/products/liqsol-p-silky.jpg"
     ],
     "summary": "Pleasantly perfumed liquid hand wash that is gentle on hands and cleans thoroughly, available in Silky and Rose variants.",
@@ -928,7 +1000,7 @@ const PRODUCTS = [
     "category": "surface",
     "make": "SAC",
     "images": [
-      "https://images.cdn-files-a.com/uploads/1989620/800_5c8b7797baf10.jpg"
+      "images/products/sac-total.jpg"
     ],
     "summary": "Concentrated all-purpose liquid detergent for restaurants, canteens, and kitchens.",
     "features": [
@@ -964,7 +1036,7 @@ const PRODUCTS = [
     "category": "surface",
     "make": "SAC",
     "images": [
-      "https://images.cdn-files-a.com/uploads/1989620/800_5c8b761931184.jpg"
+      "images/products/sac-shine-up.jpg"
     ],
     "summary": "Ready-to-use furniture polish for easy maintenance and long-lasting shine on wood and laminates.",
     "features": [
@@ -992,7 +1064,7 @@ const PRODUCTS = [
     "category": "surface",
     "make": "SAC",
     "images": [
-      "https://images.cdn-files-a.com/uploads/1989620/800_5c8b76ec0d8a8.jpg"
+      "images/products/sac-shine-ss.jpg"
     ],
     "summary": "Ready-to-use stainless steel polish for non-cookery SS surfaces such as lifts, railings, and ornamental columns.",
     "features": [
@@ -1021,7 +1093,9 @@ const PRODUCTS = [
     "model": "",
     "category": "surface",
     "make": "SAC",
-    "images": [],
+    "images": [
+      "images/products/degreasol.jpg"
+    ],
     "summary": "Concentrated industrial oil and grease spillage remover for shop floors and work surfaces.",
     "features": [
       "Helps reduce workplace slip and fall hazards",
@@ -1140,7 +1214,7 @@ const PRODUCTS = [
     "category": "vehicle",
     "make": "Lotusmatic",
     "images": [
-      "https://images.cdn-files-a.com/uploads/1989620/800_5c8b78b0221eb.jpg"
+      "images/products/car-bike-wash.jpg"
     ],
     "summary": "Concentrated car and bike wash that removes oil, grease, and mud while imparting shine.",
     "features": [
