@@ -1209,7 +1209,7 @@ const PRODUCTS = [
   },
   {
     "id": "lotus-matic-wash",
-    "name": "Lotus Matic Car/Bike Wash",
+    "name": "Lotusmatic Car/Bike Wash",
     "model": "",
     "category": "vehicle",
     "make": "Lotusmatic",
